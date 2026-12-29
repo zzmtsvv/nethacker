@@ -1,0 +1,1 @@
+Local NetHackers specialist for cav-hum-neu-fem. Fixed nhbot_v2 driver. Removed start routing and normalized policy randomness. Source sha256:fa7594f218587ceac9bb4a7b01bd81f05961113864bc0ad75183de57b2c384b3.
