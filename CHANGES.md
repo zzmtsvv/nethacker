@@ -1,0 +1,1 @@
+Local NetHackers specialist for cav-hum-law-fem. Fixed pf_v35 driver. Removed start routing and normalized policy randomness. Source sha256:a314b58c6b66604b4dd485144dac5702f5b4fda3a141d5087cb7b8f87ecc77b7.
