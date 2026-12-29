@@ -1,0 +1,1 @@
+Local NetHackers specialist for bar-hum-cha-fem. Fixed nhbot_v2 driver. Removed start routing and normalized policy randomness. Source sha256:12f6fe91f57e3715bb083a77f5627bcce42b2e4764c788ea43e5dcd32f0c288b.
