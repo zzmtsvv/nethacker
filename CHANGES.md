@@ -1,0 +1,1 @@
+Local NetHackers specialist for cav-hum-law-mal. Fixed nhbot_v3 driver. Removed start routing and normalized policy randomness. Source sha256:4385b6c14ff4dcbbe560856dc51a60af03b612692f51fa8c1700921ea1adb925.
