@@ -1,0 +1,1 @@
+Local NetHackers specialist for arc-gno-neu-mal. Fixed nhbot_v3 driver. Removed start routing and normalized policy randomness. Source sha256:8a90220fa33748e5ce1af72238c8aac699007262d09e909407ccab5708c0017e.
